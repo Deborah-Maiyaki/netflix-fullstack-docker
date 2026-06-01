@@ -1,6 +1,10 @@
 # Netflix Clone — Dockerized Full-Stack Deployment
 
-A full-stack Netflix clone containerized with Docker, stored in AWS Elastic Container Registry, and served over HTTPS via Nginx and Let's Encrypt SSL on a custom domain.
+# Project Summary
+
+A full-stack Netflix clone deployed using Docker, AWS ECR, and Nginx reverse proxy with HTTPS enabled via Let's Encrypt. The system runs a React frontend, Spring Boot backend, and MongoDB database, fully containerized and deployed on an Ubuntu EC2 server with CI/CD automation via GitHub Actions.
+
+The project demonstrates production-style deployment, container orchestration, secure routing, and automated image deployment pipelines.
 
 **Live URL:** https://deborahpod11.online
 
